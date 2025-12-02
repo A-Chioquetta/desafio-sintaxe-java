@@ -1,18 +1,27 @@
-## Getting Started
+# 🏦 Desafio: Conta Bancária via Terminal — Formação Java Developer 
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Este repositório contém a solução do desafio **"Sintaxe – Conta Banco"** do curso **Formação Java Developer** da **Digital Innovation One (DIO)**.  
+O objetivo é praticar entrada de dados pelo terminal usando a classe `Scanner`, manipulação de variáveis e concatenação de strings.
 
-## Folder Structure
+---
 
-The workspace contains two folders by default, where:
+## 📌 Descrição da Atividade
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+A aplicação deve solicitar ao usuário as seguintes informações:
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- **Nome do cliente** (texto)  
+- **Número da Agência** (texto)  
+- **Número da Conta** (inteiro)  
+- **Saldo inicial** (decimal)
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+Após coletar os dados, o programa exibe uma mensagem final formatada confirmando a criação da conta.
 
-## Dependency Management
+---
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## 🧾 Funcionalidades
+
+- Leitura de dados via terminal com `Scanner`
+- Uso de variáveis de tipos diferentes (`String`, `int`, `double`)
+- Exibição de mensagem personalizada utilizando concatenação
+
+---
